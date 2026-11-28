@@ -92,20 +92,20 @@ Each thermo chapter comes right after the quantum result it counts: spin before 
 58. [Quantum 10 Time-dependent perturbation theory](level2-qm-book/qm/10-time-dependent-perturbation.ipynb)
 59. [Quantum 11 Scattering](level2-qm-book/qm/11-scattering.ipynb)
 
-## Level 3 (planned)
+## Level 3
 
-These books aren't written yet, so these entries aren't links. They become links as each notebook is added. Chapter numbers are approximate, as in the workbook.
+Entries become links as each notebook is written; the rest are still planned. Chapter numbers are approximate, as in the workbook.
 
 ### Wave 6: advanced classical
 
 Goldstein leads, because Sakurai needs canonical transformations and Hamilton–Jacobi theory, and Jackson 11–12 needs Goldstein 7.
 
-60. Math: calculus of variations (Arfken 22)
-61. Goldstein 1–2
-62. Goldstein 3 Central forces
-63. Math: Green's functions & Sturm–Liouville (Arfken 8, 10)
-64. Jackson 1
-65. Math: tensors & eigenvalue problems (Arfken 4–6)
+60. [L3-M1 Calculus of variations (Arfken 22)](level3-book/math/01-calculus-of-variations.ipynb)
+61. [Goldstein 1–2 Lagrangian formalism](level3-book/mechanics/01-lagrangian-formalism.ipynb)
+62. [Goldstein 3 Central forces](level3-book/mechanics/02-central-forces.ipynb)
+63. [L3 E-M1 Green's functions & Sturm–Liouville (Arfken 8, 10)](level3-em-book/math/01-greens-functions-sturm-liouville.ipynb)
+64. [Jackson 1 Electrostatics](level3-em-book/em/01-electrostatics.ipynb)
+65. [L3-M2 Tensors & eigenvalue problems (Arfken 4–6)](level3-book/math/02-tensors-eigenvalue-problems.ipynb)
 66. Goldstein 4–5 Rigid bodies
 67. Goldstein 6 Small oscillations
 68. Math: Legendre, Bessel & spherical harmonics (Arfken 14–16)
@@ -137,3 +137,15 @@ Each Pathria block comes after the Sakurai chapter it uses: the density operator
 89. Sakurai 7 Identical particles
 90. Pathria 6–7 Ideal Bose & Fermi gases
 91. Pathria 11–13 Phase transitions
+
+## Side thread: Fourier and spectral analysis
+
+This thread is not part of the numbered sequence. Stages 1 and 2 need only complex numbers and Fourier series, so they can start as early as wave 2; stage 3 wants the probability from the thermo thread, and stage 6 uses the eigenvalue material of L3-M2. Fit it in at about two hours a week alongside the main subjects. See the [book's index](fourier-book/index.md) for checkpoints and the capstone.
+
+1. [F1 Fourier series and the Fourier transform](fourier-book/01-fourier-series-transform.ipynb)
+2. [F2 Sampling, the DFT and the FFT](fourier-book/02-sampling-dft-fft.ipynb)
+3. [F3 Random signals and the PSD](fourier-book/03-random-signals-psd.ipynb)
+4. [F4 Nonparametric estimation](fourier-book/04-nonparametric-estimation.ipynb)
+5. [F5 Parametric estimation](fourier-book/05-parametric-estimation.ipynb)
+6. [F6 Line spectra and high-resolution methods](fourier-book/06-line-spectra.ipynb)
+7. [F7 Time-frequency analysis and wavelets](fourier-book/07-time-frequency-wavelets.ipynb)
