@@ -11,6 +11,7 @@ Study notes organized by level of the textbook ladder.
 - [Level 3: Classical Mechanics](level3-book/index.md): Goldstein-rung mechanics with the Arfken math alongside (in progress)
 - [Level 3: Electricity and Magnetism](level3-em-book/index.md): Jackson-rung E&M with the extra Arfken math it needs (in progress)
 - [Fourier and Spectral Analysis](fourier-book/index.md): a side thread from the Fourier transform to spectral estimation and wavelets (7 notebooks)
+- [Linearity Across the Math Courses](linearity-book/index.md): a side thread on the one idea behind Calc 3, differential equations and linear algebra (1 notebook)
 
 ## Project outline
 

@@ -149,3 +149,9 @@ This thread is not part of the numbered sequence. Stages 1 and 2 need only compl
 5. [F5 Parametric estimation](fourier-book/05-parametric-estimation.ipynb)
 6. [F6 Line spectra and high-resolution methods](fourier-book/06-line-spectra.ipynb)
 7. [F7 Time-frequency analysis and wavelets](fourier-book/07-time-frequency-wavelets.ipynb)
+
+## Side thread: Linearity across the math courses
+
+This thread is not part of the numbered sequence either. It is for mathematical maturity: it shows that Calc 3, differential equations and linear algebra are organized around one idea, the linear map. It assumes L2-M3, M4 and M6, so it can start any time after M6. See the [book's index](linearity-book/index.md).
+
+1. [LN1 One idea, three courses](linearity-book/01-one-idea-three-courses.ipynb)

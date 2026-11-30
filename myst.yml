@@ -122,6 +122,9 @@ project:
         - file: fourier-book/05-parametric-estimation.ipynb
         - file: fourier-book/06-line-spectra.ipynb
         - file: fourier-book/07-time-frequency-wavelets.ipynb
+    - file: linearity-book/index.md
+      children:
+        - file: linearity-book/01-one-idea-three-courses.ipynb
   exclude:
     - to-fix/*  # working notes (also gitignored), kept out of the built book
   math:
