@@ -2,16 +2,11 @@
 title: Physics Texts
 ---
 
-Study notes organized by level of the textbook ladder.
+Study notes organized by level of the textbook ladder, with each level grouped into the waves of the [study order](study-order.md).
 
-- [Level 2: Classical Mechanics](level2-book/index.md): Taylor-rung mechanics with the math alongside
-- [Level 2: Electricity and Magnetism](level2-em-book/index.md): Griffiths-rung E&M with the extra math it needs
-- [Level 2: Quantum Mechanics](level2-qm-book/index.md): Griffiths-QM-rung quantum mechanics with the extra math it needs
-- [Level 2: Thermal and Statistical Physics](level2-thermo-book/index.md): Schroeder-rung thermo and stat mech with the extra math it needs
-- [Level 3: Classical Mechanics](level3-book/index.md): Goldstein-rung mechanics with the Arfken math alongside (in progress)
-- [Level 3: Electricity and Magnetism](level3-em-book/index.md): Jackson-rung E&M with the extra Arfken math it needs (in progress)
-- [Fourier and Spectral Analysis](fourier-book/index.md): a side thread from the Fourier transform to spectral estimation and wavelets (7 notebooks)
-- [Linearity Across the Math Courses](linearity-book/index.md): a side thread on the one idea behind Calc 3, differential equations and linear algebra (1 notebook)
+- [Level 2](level-2/index.md): waves 2–5. Subject guides: [classical mechanics](level-2/subjects/mechanics.md) (Taylor), [E&M](level-2/subjects/em.md) (Griffiths), [quantum mechanics](level-2/subjects/quantum.md) (Griffiths), [thermal and statistical physics](level-2/subjects/thermo.md) (Schroeder)
+- [Level 3](level-3/index.md): wave 6 complete; wave 7 planned. Subject guides: [classical mechanics](level-3/subjects/mechanics.md) (Goldstein), [E&M](level-3/subjects/em.md) (Jackson)
+- [Additional topics](additional-topics/index.md): side threads outside the main sequence: [Fourier and spectral analysis](additional-topics/fourier/index.md) (7 notebooks) and [linearity across the math courses](additional-topics/linearity/index.md) (1 notebook)
 
 ## Project outline
 
@@ -23,10 +18,10 @@ Each subject climbs three levels. Level 1 lives in my own notes; this site holds
 
 | Subject | Level 1 (foundation) | Level 2 (intermediate) | Level 3 (advanced) |
 |---|---|---|---|
-| Mechanics | Tipler & Mosca | [Taylor: Level 2 Classical Mechanics](level2-book/index.md) (12 chapters, 7 math) | [Goldstein: Level 3 Classical Mechanics](level3-book/index.md) (in progress) |
-| E&M | Tipler & Mosca | [Griffiths: Level 2 Electricity and Magnetism](level2-em-book/index.md) (10 chapters, 3 math) | [Jackson: Level 3 Electricity and Magnetism](level3-em-book/index.md) (in progress) |
-| Quantum | Tipler & Mosca (modern physics) | [Griffiths QM: Level 2 Quantum Mechanics](level2-qm-book/index.md) (11 chapters, 5 math) | Sakurai (planned) |
-| Thermo / stat mech | Tipler & Mosca | [Schroeder: Level 2 Thermal and Statistical Physics](level2-thermo-book/index.md) (8 chapters, 3 math) | Pathria (planned) |
+| Mechanics | Tipler & Mosca | [Taylor: Level 2 Classical Mechanics](level-2/subjects/mechanics.md) (12 chapters, 7 math) | [Goldstein: Level 3 Classical Mechanics](level-3/subjects/mechanics.md) (in progress) |
+| E&M | Tipler & Mosca | [Griffiths: Level 2 Electricity and Magnetism](level-2/subjects/em.md) (10 chapters, 3 math) | [Jackson: Level 3 Electricity and Magnetism](level-3/subjects/em.md) (in progress) |
+| Quantum | Tipler & Mosca (modern physics) | [Griffiths QM: Level 2 Quantum Mechanics](level-2/subjects/quantum.md) (11 chapters, 5 math) | Sakurai (planned) |
+| Thermo / stat mech | Tipler & Mosca | [Schroeder: Level 2 Thermal and Statistical Physics](level-2/subjects/thermo.md) (8 chapters, 3 math) | Pathria (planned) |
 | Math, alongside | Stewart | Boas (with Stewart and Zill) | Arfken (with Zill) |
 
 ## Study order

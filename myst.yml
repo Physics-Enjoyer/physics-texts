@@ -12,119 +12,123 @@ project:
     - file: study-order.md      # every notebook in one linked sequence
     - file: lecture-videos-level-2-mechanics-and-math.md
     - file: references.md         # textbooks, with references.bib
-    - file: level2-book/index.md
+    - file: level-2/index.md
       children:
-        - title: Math
+        - title: Subject guides
           children:
-            - file: level2-book/math/01-vectors-odes.ipynb
-            - file: level2-book/math/02-coordinates-integrals-delta.ipynb
-            - file: level2-book/math/03-multivariable-calculus.ipynb
-            - file: level2-book/math/04-linear-odes-fourier.ipynb
-            - file: level2-book/math/05-calculus-of-variations.ipynb
-            - file: level2-book/math/06-linear-algebra.ipynb
-            - file: level2-book/math/07-legendre-phase-hyperbolic.ipynb
-        - title: Mechanics
+            - file: level-2/subjects/mechanics.md
+            - file: level-2/subjects/em.md
+            - file: level-2/subjects/quantum.md
+            - file: level-2/subjects/thermo.md
+        - title: "Wave 2: First formalism"
           children:
-            - file: level2-book/mechanics/01-newtons-laws.ipynb
-            - file: level2-book/mechanics/02-momentum-collisions.ipynb
-            - file: level2-book/mechanics/03-angular-momentum.ipynb
-            - file: level2-book/mechanics/04-work-energy.ipynb
-            - file: level2-book/mechanics/05-oscillations.ipynb
-            - file: level2-book/mechanics/06-lagrangian-mechanics.ipynb
-            - file: level2-book/mechanics/07-gravity-orbits.ipynb
-            - file: level2-book/mechanics/08-noninertial-frames.ipynb
-            - file: level2-book/mechanics/09-rigid-bodies.ipynb
-            - file: level2-book/mechanics/10-normal-modes.ipynb
-            - file: level2-book/mechanics/11-hamiltonian-mechanics.ipynb
-            - file: level2-book/mechanics/12-special-relativity.ipynb
-    - file: level2-em-book/index.md
+            - file: level-2/wave-2-first-formalism/01-m1-vectors-odes.ipynb
+            - file: level-2/wave-2-first-formalism/02-mech01-newtons-laws.ipynb
+            - file: level-2/wave-2-first-formalism/03-m2-coordinates-integrals-delta.ipynb
+            - file: level-2/wave-2-first-formalism/04-mech02-momentum-collisions.ipynb
+            - file: level-2/wave-2-first-formalism/05-mech03-angular-momentum.ipynb
+            - file: level-2/wave-2-first-formalism/06-m3-multivariable-calculus.ipynb
+            - file: level-2/wave-2-first-formalism/07-mech04-work-energy.ipynb
+            - file: level-2/wave-2-first-formalism/08-m4-linear-odes-fourier.ipynb
+            - file: level-2/wave-2-first-formalism/09-mech05-oscillations.ipynb
+            - file: level-2/wave-2-first-formalism/10-t-m1-counting-probability-stirling.ipynb
+            - file: level-2/wave-2-first-formalism/11-t-m2-gaussian-gamma-integrals.ipynb
+            - file: level-2/wave-2-first-formalism/12-thermo01-ideal-gas-kinetic-theory.ipynb
+            - file: level-2/wave-2-first-formalism/13-t-m3-thermodynamic-calculus.ipynb
+            - file: level-2/wave-2-first-formalism/14-thermo02-first-law-heat-capacity.ipynb
+            - file: level-2/wave-2-first-formalism/15-thermo03-entropy-second-law.ipynb
+            - file: level-2/wave-2-first-formalism/16-thermo04-engines-refrigerators.ipynb
+        - title: "Wave 3: Variational mechanics and fields"
+          children:
+            - file: level-2/wave-3-variational-mechanics-and-fields/17-m5-calculus-of-variations.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/18-mech06-lagrangian-mechanics.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/19-em-m1-vector-calculus-fields.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/20-em01-electrostatics.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/21-em02-potential-energy.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/22-mech07-gravity-orbits.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/23-m6-linear-algebra.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/24-mech08-noninertial-frames.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/25-mech09-rigid-bodies.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/26-mech10-normal-modes.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/27-em-m2-separation-of-variables.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/28-em03-boundary-value-problems.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/29-em04-multipoles.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/30-em05-dielectrics.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/31-em06-magnetostatics.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/32-m7-legendre-phase-hyperbolic.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/33-mech11-hamiltonian-mechanics.ipynb
+            - file: level-2/wave-3-variational-mechanics-and-fields/34-mech12-special-relativity.ipynb
+        - title: "Wave 4: Maxwell and first quantum"
+          children:
+            - file: level-2/wave-4-maxwell-and-first-quantum/35-em07-induction-maxwell.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/36-em-m3-waves-fourier-transforms.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/37-em08-em-waves.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/38-qm-m1-complex-probability.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/39-qm01-wave-function.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/40-qm02-wells-tunneling.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/41-qm-m2-series-solutions-special-functions.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/42-qm03-harmonic-oscillator.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/43-qm-m3-hilbert-space-dirac.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/44-qm04-formalism.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/45-em09-radiation.ipynb
+            - file: level-2/wave-4-maxwell-and-first-quantum/46-em10-relativity-electrodynamics.ipynb
+        - title: "Wave 5: Quantum core and stat mech"
+          children:
+            - file: level-2/wave-5-quantum-core-and-stat-mech/47-qm-m4-rotations-spherical-harmonics.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/48-qm05-hydrogen-3d.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/49-thermo05-free-energy-phase-equilibria.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/50-qm06-angular-momentum-spin.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/51-thermo06-boltzmann-statistics.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/52-qm07-identical-particles.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/53-thermo07-quantum-statistics.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/54-thermo08-phase-transitions.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/55-qm08-time-independent-perturbation.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/56-qm-m5-asymptotics-wkb-bessel.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/57-qm09-variational-wkb.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/58-qm10-time-dependent-perturbation.ipynb
+            - file: level-2/wave-5-quantum-core-and-stat-mech/59-qm11-scattering.ipynb
+    - file: level-3/index.md
       children:
-        - title: Math
+        - title: Subject guides
           children:
-            - file: level2-em-book/math/01-vector-calculus-fields.ipynb
-            - file: level2-em-book/math/02-separation-of-variables.ipynb
-            - file: level2-em-book/math/03-waves-fourier-transforms.ipynb
-        - title: E&M
+            - file: level-3/subjects/mechanics.md
+            - file: level-3/subjects/em.md
+        - title: "Wave 6: Advanced classical"
           children:
-            - file: level2-em-book/em/01-electrostatics.ipynb
-            - file: level2-em-book/em/02-potential-energy.ipynb
-            - file: level2-em-book/em/03-boundary-value-problems.ipynb
-            - file: level2-em-book/em/04-multipoles.ipynb
-            - file: level2-em-book/em/05-dielectrics.ipynb
-            - file: level2-em-book/em/06-magnetostatics.ipynb
-            - file: level2-em-book/em/07-induction-maxwell.ipynb
-            - file: level2-em-book/em/08-em-waves.ipynb
-            - file: level2-em-book/em/09-radiation.ipynb
-            - file: level2-em-book/em/10-relativity-electrodynamics.ipynb
-    - file: level2-qm-book/index.md
+            - file: level-3/wave-6-advanced-classical/60-l3-m1-calculus-of-variations.ipynb
+            - file: level-3/wave-6-advanced-classical/61-goldstein01-02-lagrangian-formalism.ipynb
+            - file: level-3/wave-6-advanced-classical/62-goldstein03-central-forces.ipynb
+            - file: level-3/wave-6-advanced-classical/63-l3-em-m1-greens-functions-sturm-liouville.ipynb
+            - file: level-3/wave-6-advanced-classical/64-jackson01-electrostatics.ipynb
+            - file: level-3/wave-6-advanced-classical/65-l3-m2-tensors-eigenvalue-problems.ipynb
+            - file: level-3/wave-6-advanced-classical/66-goldstein04-05-rigid-bodies.ipynb
+            - file: level-3/wave-6-advanced-classical/67-goldstein06-small-oscillations.ipynb
+            - file: level-3/wave-6-advanced-classical/68-l3-em-m2-legendre-bessel-spherical-harmonics.ipynb
+            - file: level-3/wave-6-advanced-classical/69-jackson02-03-boundary-value-problems.ipynb
+            - file: level-3/wave-6-advanced-classical/70-jackson04-multipoles-dielectrics.ipynb
+            - file: level-3/wave-6-advanced-classical/71-goldstein07-relativity.ipynb
+            - file: level-3/wave-6-advanced-classical/72-l3-m3-phase-portraits.ipynb
+            - file: level-3/wave-6-advanced-classical/73-goldstein08-10-hamiltonian-hamilton-jacobi.ipynb
+            - file: level-3/wave-6-advanced-classical/74-jackson05-06-magnetostatics-maxwell.ipynb
+            - file: level-3/wave-6-advanced-classical/75-l3-em-m3-complex-variables-transforms.ipynb
+            - file: level-3/wave-6-advanced-classical/76-jackson07-08-waves-waveguides.ipynb
+            - file: level-3/wave-6-advanced-classical/77-jackson09-radiation.ipynb
+            - file: level-3/wave-6-advanced-classical/78-jackson11-12-covariant-electrodynamics.ipynb
+            - file: level-3/wave-6-advanced-classical/79-jackson14-radiation-moving-charges.ipynb
+    - file: additional-topics/index.md
       children:
-        - title: Math
+        - file: additional-topics/fourier/index.md
           children:
-            - file: level2-qm-book/math/01-complex-probability.ipynb
-            - file: level2-qm-book/math/02-series-solutions-special-functions.ipynb
-            - file: level2-qm-book/math/03-hilbert-space-dirac.ipynb
-            - file: level2-qm-book/math/04-rotations-spherical-harmonics.ipynb
-            - file: level2-qm-book/math/05-asymptotics-wkb-bessel.ipynb
-        - title: Quantum
+            - file: additional-topics/fourier/01-fourier-series-transform.ipynb
+            - file: additional-topics/fourier/02-sampling-dft-fft.ipynb
+            - file: additional-topics/fourier/03-random-signals-psd.ipynb
+            - file: additional-topics/fourier/04-nonparametric-estimation.ipynb
+            - file: additional-topics/fourier/05-parametric-estimation.ipynb
+            - file: additional-topics/fourier/06-line-spectra.ipynb
+            - file: additional-topics/fourier/07-time-frequency-wavelets.ipynb
+        - file: additional-topics/linearity/index.md
           children:
-            - file: level2-qm-book/qm/01-wave-function.ipynb
-            - file: level2-qm-book/qm/02-wells-tunneling.ipynb
-            - file: level2-qm-book/qm/03-harmonic-oscillator.ipynb
-            - file: level2-qm-book/qm/04-formalism.ipynb
-            - file: level2-qm-book/qm/05-hydrogen-3d.ipynb
-            - file: level2-qm-book/qm/06-angular-momentum-spin.ipynb
-            - file: level2-qm-book/qm/07-identical-particles.ipynb
-            - file: level2-qm-book/qm/08-time-independent-perturbation.ipynb
-            - file: level2-qm-book/qm/09-variational-wkb.ipynb
-            - file: level2-qm-book/qm/10-time-dependent-perturbation.ipynb
-            - file: level2-qm-book/qm/11-scattering.ipynb
-    - file: level2-thermo-book/index.md
-      children:
-        - title: Math
-          children:
-            - file: level2-thermo-book/math/01-counting-probability-stirling.ipynb
-            - file: level2-thermo-book/math/02-gaussian-gamma-integrals.ipynb
-            - file: level2-thermo-book/math/03-thermodynamic-calculus.ipynb
-        - title: Thermo and stat mech
-          children:
-            - file: level2-thermo-book/thermo/01-ideal-gas-kinetic-theory.ipynb
-            - file: level2-thermo-book/thermo/02-first-law-heat-capacity.ipynb
-            - file: level2-thermo-book/thermo/03-entropy-second-law.ipynb
-            - file: level2-thermo-book/thermo/04-engines-refrigerators.ipynb
-            - file: level2-thermo-book/thermo/05-free-energy-phase-equilibria.ipynb
-            - file: level2-thermo-book/thermo/06-boltzmann-statistics.ipynb
-            - file: level2-thermo-book/thermo/07-quantum-statistics.ipynb
-            - file: level2-thermo-book/thermo/08-phase-transitions.ipynb
-    - file: level3-book/index.md
-      children:
-        - title: Math
-          children:
-            - file: level3-book/math/01-calculus-of-variations.ipynb
-            - file: level3-book/math/02-tensors-eigenvalue-problems.ipynb
-        - title: Mechanics
-          children:
-            - file: level3-book/mechanics/01-lagrangian-formalism.ipynb
-            - file: level3-book/mechanics/02-central-forces.ipynb
-    - file: level3-em-book/index.md
-      children:
-        - title: Math
-          children:
-            - file: level3-em-book/math/01-greens-functions-sturm-liouville.ipynb
-        - title: E&M
-          children:
-            - file: level3-em-book/em/01-electrostatics.ipynb
-    - file: fourier-book/index.md
-      children:
-        - file: fourier-book/01-fourier-series-transform.ipynb
-        - file: fourier-book/02-sampling-dft-fft.ipynb
-        - file: fourier-book/03-random-signals-psd.ipynb
-        - file: fourier-book/04-nonparametric-estimation.ipynb
-        - file: fourier-book/05-parametric-estimation.ipynb
-        - file: fourier-book/06-line-spectra.ipynb
-        - file: fourier-book/07-time-frequency-wavelets.ipynb
-    - file: linearity-book/index.md
-      children:
-        - file: linearity-book/01-one-idea-three-courses.ipynb
+            - file: additional-topics/linearity/01-one-idea-three-courses.ipynb
   exclude:
     - to-fix/*  # working notes (also gitignored), kept out of the built book
   math:
